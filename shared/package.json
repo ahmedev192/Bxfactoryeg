@@ -13,10 +13,10 @@
     }
   },
   "scripts": {
-    "build": "npm run build:esm && npm run build:cjs",
-    "build:esm": "tsc",
-    "build:cjs": "tsc -p tsconfig.cjs.json && node -e \"require('fs').copyFileSync('dist-cjs/index.js','dist-cjs/index.cjs')\"",
-    "dev": "tsc --watch"
+    "build": "node init && npm run build:esm && npm run build:cjs",
+    "build:esm": "node init && tsc",
+    "build:cjs": "node init && tsc -p tsconfig.cjs.json && node -e \"require('fs').copyFileSync('dist-cjs/index.js','dist-cjs/index.cjs')\"",
+    "dev": "node init && tsc --watch"
   },
   "devDependencies": {
     "typescript": "^5.7.3"

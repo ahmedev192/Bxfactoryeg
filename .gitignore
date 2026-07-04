@@ -1,8 +1,9 @@
 node_modules/
 dist/
-.env
+.deploy/
 backend/dev.db
 backend/dev.db-journal
 backend/uploads/
 *.log
 .DS_Store
+config.bat
